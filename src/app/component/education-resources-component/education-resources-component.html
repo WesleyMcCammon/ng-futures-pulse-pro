@@ -1,0 +1,23 @@
+<div class="page-header">
+    <h1>Educational Resources</h1>
+    <p>Curated tools and platforms to elevate your trading skills</p>
+</div>
+&nbsp;
+<table>
+    <thead>
+        <tr>
+            <th>Resource</th>
+            <th>Description</th>
+            <th>Link</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(educationResource of educationResources; track educationResource) {
+            <tr>
+                <td>{{educationResource.name}}</td>
+                <td>{{educationResource.description}}</td>
+                <td><a [href]="educationResource.link">Visit Site</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

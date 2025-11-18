@@ -1,0 +1,136 @@
+<div class="page-header">
+    <h1>Top US Brokers</h1>
+    <p>Trusted, regulated, and ranked for 2025</p>
+</div>
+&nbsp;
+<table>
+    <thead>
+        <tr>
+            <th>Broker Name</th>
+            <th>Features</th>
+            <th>Min Capital</th>
+            <th>Fees</th>
+            <th>Website</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(usBroker of usBrokers; track usBroker) {
+            <tr>
+                <td>{{usBroker.name}}</td>
+                <td>{{usBroker.features}}</td>
+                <td>{{usBroker.minimumCapital}}</td>
+                <td>{{usBroker.fees}}</td>
+                <td>
+                    <a [href]="usBroker.link">Visit</a>
+                </td>
+            </tr>
+        }
+<!--         
+        <tr>
+            <td>FOREX.com</td>
+            <td>Low spreads, strong platform</td>
+            <td>$100</td>
+            <td>Spreads from 0.8 pips', link: 'https://www.forex.com'});
+        </tr>
+        <tr>
+            <td>OANDA</td>
+            <td>Best overall for US traders</td>
+            <td>$0</td>
+            <td>No commission, variable spreads', link: 'https://www.oanda.com'});
+        </tr>
+        <tr>
+            <td>Interactive Brokers</td>
+            <td>Ultra-low fees, wide range</td>
+            <td>$0</td>
+            <td>$2.00 per trade', link: 'https://www.interactivebrokers.com'});
+        </tr>
+        <tr>
+            <td>IG US</td>
+            <td>Top-tier platform and education</td>
+            <td>$250</td>
+            <td>Spreads from 0.6 pips', link: 'https://www.ig.com/us'});
+        </tr>
+        <tr>
+            <td>Charles Schwab</td>
+            <td>Excellent research and support</td>
+            <td>$0</td>
+            <td>Commission-free forex', link: 'https://www.schwab.com'});
+        </tr>
+        usBrokers.push({name: >Tastyfx</td>
+            <td style="padding:1rem;">Beginner-friendly, intuitive platform</td>
+            <td style="padding:1rem;">$0</td>
+            <td style="padding:1rem;">Commission-free, tight spreads', link: 'https://www.tastytrade.com/fx'});
+        </tr>
+        usBrokers.push({name: >Nadex</td>
+            <td style="padding:1rem;">Best for binary and options trading</td>
+            <td style="padding:1rem;">$250</td>
+            <td style="padding:1rem;">$1 per contract, no spread markup', link: 'https://www.nadex.com'});
+        </tr>
+        usBrokers.push({name: >Trading.com</td>
+            <td style="padding:1rem;">MT5-focused, fast execution</td>
+            <td style="padding:1rem;">$50</td>
+            <td style="padding:1rem;">Spreads from 0.7 pips', link: 'https://www.trading.com'});
+        </tr>
+        usBrokers.push({name: >eToro</td>
+            <td style="padding:1rem;">Top copy trading platform</td>
+            <td style="padding:1rem;">$10</td>
+            <td style="padding:1rem;">Spreads from 1.0 pips', link: 'https://www.etoro.com'});
+        </tr>
+        usBrokers.push({name: >TD Ameritrade</td>
+            <td style="padding:1rem;">Strong research tools and thinkorswim platform</td>
+            <td style="padding:1rem;">$0</td>
+            <td style="padding:1rem;">Commission-free forex, variable spreads', link: 'https://www.tdameritrade.com'});
+        </tr>
+        usBrokers.push({name: >Ally Invest</td>
+            <td style="padding:1rem;">Great for multi-asset trading and low-cost investing</td>
+            <td style="padding:1rem;">$0</td>
+            <td style="padding:1rem;">Low spreads, no commission', link: 'https://www.ally.com/invest'});
+        </tr>
+        usBrokers.push({name: >ThinkMarkets</td>
+            <td style="padding:1rem;">Competitive spreads and fast execution</td>
+            <td style="padding:1rem;">$250</td>
+            <td style="padding:1rem;">Spreads from 0.4 pips', link: 'https://www.thinkmarkets.com'});
+        </tr>
+        usBrokers.push({name: >TradeStation</td>
+            <td style="padding:1rem;">Advanced charting and algorithmic tools</td>
+            <td style="padding:1rem;">$500</td>
+            <td style="padding:1rem;">$5 per trade or commission-free plans', link: 'https://www.tradestation.com'});
+        </tr>
+        usBrokers.push({name: >Saxo Bank</td>
+            <td style="padding:1rem;">Premium platform and global access</td>
+            <td style="padding:1rem;">$2,000</td>
+            <td style="padding:1rem;">Spreads from 0.6 pips', link: 'https://www.home.saxo'});
+        </tr>
+        usBrokers.push({name: >CMC Markets</td>
+            <td style="padding:1rem;">Wide range of forex pairs and tools</td>
+            <td style="padding:1rem;">$0</td>
+            <td style="padding:1rem;">Spreads from 0.7 pips', link: 'https://www.cmcmarkets.com'});
+        </tr>
+        usBrokers.push({name: >AvaTrade</td>
+            <td style="padding:1rem;">Strong mobile trading and fixed spreads</td>
+            <td style="padding:1rem;">$100</td>
+            <td style="padding:1rem;">Fixed spreads from 0.9 pips', link: 'https://www.avatrade.com'});
+        </tr>
+        usBrokers.push({name: >FXCM</td>
+            <td style="padding:1rem;">Good for algorithmic and API trading</td>
+            <td style="padding:1rem;">$50</td>
+            <td style="padding:1rem;">Spreads from 1.3 pips', link: 'https://www.fxcm.com'});
+        </tr>
+        usBrokers.push({name: >Pepperstone</td>
+            <td style="padding:1rem;">Fast execution, low latency</td>
+            <td style="padding:1rem;">$0</td>
+            <td style="padding:1rem;">Spreads from 0.0 pips + commission', link: 'https://www.pepperstone.com'});
+        </tr>
+        usBrokers.push({name: >IC Markets</td>
+            <td style="padding:1rem;">Tight spreads, MT4/MT5 support</td>
+            <td style="padding:1rem;">$200</td>
+            <td style="padding:1rem;">Spreads from 0.1 pips', link: 'https://www.icmarkets.com'});
+        </tr>
+        usBrokers.push({name: >Capital.com</td>
+            <td style="padding:1rem;">AI-powered insights and education</td>
+            <td style="padding:1rem;">$20</td>
+            <td style="padding:1rem;">Commission-free, tight spreads', link: 'https://www.capital.com'});
+        </tr> -->
+
+    </tbody>
+</table>
